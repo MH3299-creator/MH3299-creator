@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**MH3299-creator/MH3299-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mubarak Hussain 👋
 
-Here are some ideas to get you started:
+### IT Application Support | Production Support | ITSM
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+IT Support professional with 6.8 years of experience in
+Application Support, Production Support, Incident Management
+and technical troubleshooting.
+
+### 🔧 Technical Skills
+- ITSM & Incident Management
+- Application & Production Support
+- SQL & PostgreSQL
+- Linux & Windows Troubleshooting
+- SLA & Service Request Management
+- Microsoft Excel & Reporting
+- Selenium & Automation Fundamentals
+- Java & RDBMS Fundamentals
+
+### 💼 Professional Experience
+- Application and Production Support
+- Incident lifecycle management
+- Critical incident troubleshooting
+- Root Cause Analysis (RCA)
+- SLA monitoring and backlog management
+- Knowledge Base and SOP documentation
+
+### 🎯 Career Interests
+Application Support | Production Support |
+IT Operations | ITSM | Technical Support |
+Service Delivery
+
+### 📍 Location
+Chennai, India
